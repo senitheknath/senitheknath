@@ -14,10 +14,10 @@ I mostly work on web and app development, and I also enjoy experimenting with ga
 
 ## A Bit About Me
 
-- ⌨️ I'm a custom keyboard enthusiast.
-- 🧱 I like building things that are simple, useful, and easy to understand.
-- 🎨 I sketch ideas in Procreate and turn some of them into projects.
-- 🕹️ I'm exploring game development with Unity and Godot.
-- 🌱 I'm always learning something new—and occasionally debugging something old.
+- I'm a custom keyboard enthusiast.
+- I like building things that are simple, useful, and easy to understand.
+- I sketch ideas in Procreate and turn some of them into projects.
+- I'm exploring game development with Unity and Godot.
+- I'm always learning something new—and occasionally debugging something old.
 
 Thanks for stopping by! Feel free to check out my projects.

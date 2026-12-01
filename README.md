@@ -2,7 +2,7 @@
 
 I'm a Computer Science student from Sri Lanka who enjoys learning by building things.
 
-I mostly work on web and app development, and I also enjoy experimenting with game development, UI design, and creative coding. This is a fresh profile where I'll be sharing small projects, experiments, and things I'm currently working on. I try to build things from scratch and understand how they work—though I can't promise I haven't borrowed a little inspiration along the way 🙂
+I mostly work on web and app development, and I also enjoy experimenting with game development, UI design, and creative coding. This is a fresh profile where I'll be sharing small projects, experiments, and things I'm currently working on. I try to build things from scratch and understand how they work—though I can't promise I haven't borrowed a little inspiration along the way
 
 ## Tools & Technologies
 

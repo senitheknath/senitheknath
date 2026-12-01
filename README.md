@@ -7,9 +7,9 @@ I mostly work on web and app development, and I also enjoy experimenting with ga
 ## Tools & Technologies
 
 - **App development:** Flutter
-- **Web development:** HTML, CSS
+- **Web development:** HTML, CSS, tailwind
 - **UI design:** Figma, Photoshop
-- **Game development:** Unity, Godot
+- **Game development:** Unity
 - **Exploring:** C, Rust, Webots, and Hyprland rising
 
 ## A Bit About Me

@@ -9,7 +9,7 @@ I mostly work on web and app development, and I also enjoy experimenting with ga
 - **Front-End Frameworks:** React
 - **UI design:** Figma, Photoshop
 - **Game development:** Unity
-- **Exploring:** C, Rust, Webots, and Hyprland rising
+- **Exploring:** C, Rust, Jupyter, and Hyprland rising
 
 ## A Bit About Me
 

@@ -20,3 +20,7 @@ I mostly work on web and app development, and I also enjoy experimenting with ga
 - I'm always learning something new—and occasionally debugging something old.
 
 Thanks for stopping by! Feel free to check out my projects.
+
+<p align="center">
+  <img src="gif.gif" width="30%" alt="Profile Banner">
+</p>
